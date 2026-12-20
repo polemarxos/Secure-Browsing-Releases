@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.5.0
+- Ad blocker with a list of about 90,000 ad domains, kept up to date. The shield button turns it off everywhere or for one site.
+- Tracker blocking is now its own switch.
+- Allowing the physical keyboard in pages hides the on-screen keyboard; blocking it again shows it.
+- The update check at start no longer depends on the browser starting and retries when there's no internet. About shows the last check.
+- Fixed: after switching tabs the address bar could show the other tab's address.
+- Settings drop-downs and lists match the dark theme.
+
 ## 1.4.1
 - Updates now come from the public download page, so no GitHub token is needed any more. The token settings were removed.
 - Falls back to the release page when GitHub's hourly limit for update checks is used up.
