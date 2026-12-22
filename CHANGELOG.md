@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.1
+- New installer, `SecureBrowsing-Setup-1.5.1.exe`: puts Secure Browsing in its own folder (only for you, no administrator needed), with a Start menu entry and an uninstaller. The single exe is still there; both update themselves.
+
 ## 1.5.0
 - Ad blocker with a list of about 90,000 ad domains, kept up to date. The shield button turns it off everywhere or for one site.
 - Tracker blocking is now its own switch.

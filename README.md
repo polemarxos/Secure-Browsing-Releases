@@ -12,7 +12,8 @@ Get the latest version from [Releases](../../releases/latest):
 
 | File | Needs |
 |---|---|
-| `SecureBrowsing-standalone.exe` | nothing extra |
+| `SecureBrowsing-Setup-x.y.z.exe` | nothing extra: installer (recommended), own folder, Start menu entry, uninstall from Windows Settings |
+| `SecureBrowsing-standalone.exe` | nothing extra; put it in a folder of its own |
 | `SecureBrowsing.exe` | the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) (smaller download) |
 
 Both need the Microsoft Edge WebView2 Runtime, which Windows 11 already has. Put the exe in a folder you can write to (for example Documents) so it can update itself.
